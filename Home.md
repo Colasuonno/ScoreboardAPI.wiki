@@ -14,8 +14,17 @@ First of all you have to add this API to the dependencies of your plugin then yo
 ### Updating NiceBoard
 
 
-```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
+```java
+            // init NiceBoard using ScoreboardUtil
+            NiceBoard nice = ScoreboardUtil.registerScoreboard(DisplaySlot.SIDEBAR, "My Title");
+
+            // Set score of scoreboard by index
+            nice.setScore("&cTest", 1);
+
+            // Remove score of scoreboard by index
+            nice.removeScore(1);
+
+            // Set to player the NiceBoard
+            nice.addPlayer(e.getPlayer());
+
 ```
