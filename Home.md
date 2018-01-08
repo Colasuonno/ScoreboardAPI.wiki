@@ -8,23 +8,12 @@ Want to get information from **ScoreboardAPI**? Here you can find a useful list 
 
 First of all you have to add this API to the dependencies of your plugin then you can init the **NiceBoard**.
                                          
-            `  @EventHandler
-    public void onjoin(PlayerJoinEvent e){
+        ```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```  
 
-            // init NiceBoard using ScoreboardUtil
-            NiceBoard nice = ScoreboardUtil.registerScoreboard(DisplaySlot.SIDEBAR, "My Title");
-
-            // Set score of scoreboard by index
-            nice.setScore("&cTest", 1);
-
-            // Remove score of scoreboard by index
-            nice.removeScore(1);
-
-            // Set to player the NiceBoard
-            nice.addPlayer(e.getPlayer());
-
-
-    }`
 
 ### Updating NiceBoard
                  `int`
