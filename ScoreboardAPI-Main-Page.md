@@ -1,7 +1,7 @@
 Want to get information from **ScoreboardAPI**? Here you can find a useful list of tutorial on this plugin's API.
 
 # Redirect to useful pages
-* [pippo.it](pippo.it)
+* [Spigot Resource](https://www.spigotmc.org/resources/scoreboardapi-beta.51831/)
 
 # Features
 * Title (Max Lenght: 32) ✔
