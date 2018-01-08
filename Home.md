@@ -8,7 +8,10 @@ Want to get information from **ScoreboardAPI**? Here you can find a useful list 
 
 First of all you have to add this API to the dependencies of your plugin then you can init the **NiceBoard**.
                                          
-            ` init NiceBoard using ScoreboardUtil
+            `  @EventHandler
+    public void onjoin(PlayerJoinEvent e){
+
+            // init NiceBoard using ScoreboardUtil
             NiceBoard nice = ScoreboardUtil.registerScoreboard(DisplaySlot.SIDEBAR, "My Title");
 
             // Set score of scoreboard by index
@@ -18,7 +21,10 @@ First of all you have to add this API to the dependencies of your plugin then yo
             nice.removeScore(1);
 
             // Set to player the NiceBoard
-            nice.addPlayer(e.getPlayer());`
+            nice.addPlayer(e.getPlayer());
+
+
+    }`
 
 ### Updating NiceBoard
                  `int`
